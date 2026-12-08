@@ -134,6 +134,9 @@ I used Free Tier eligible instances and didn't create a NAT Gateway, because it 
 **private-sg inbound rules**
 ![private-sg rules](screenshots/05-private-sg.png)
 
+**IGW Page**
+![IGW](screenshots/07-igw.png)
+
 **nginx page loading from the internet**
 ![nginx page](screenshots/06-nginx-page.png)
 
